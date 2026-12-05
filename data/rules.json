@@ -1,0 +1,1440 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-28",
+  "apps": [
+    {
+      "id": "mercari",
+      "displayName": "メルカリ",
+      "services": [
+        {
+          "name": "らくらくメルカリ便",
+          "carrier": "yamato",
+          "methods": [
+            {
+              "id": "mercari-nekoposu",
+              "name": "ネコポス",
+              "family": null,
+              "priceYen": 210,
+              "material": null,
+              "limits": {
+                "maxLongCm": 34,
+                "maxMidCm": null,
+                "maxShortCm": 3.0,
+                "maxSumCm": 60,
+                "maxWeightKg": 1
+              },
+              "goodFor": [
+                "Tシャツ",
+                "本",
+                "ゲームソフト"
+              ],
+              "illustration": "freeEnvelope"
+            },
+            {
+              "id": "mercari-compact",
+              "name": "宅急便コンパクト（専用BOX）",
+              "family": null,
+              "priceYen": 450,
+              "material": {
+                "name": "宅急便コンパクト専用BOX",
+                "priceYen": 70,
+                "affiliateKey": "compactBox"
+              },
+              "limits": {
+                "maxLongCm": 25,
+                "maxMidCm": 20,
+                "maxShortCm": 5,
+                "maxSumCm": null,
+                "maxWeightKg": null
+              },
+              "goodFor": [
+                "コスメ",
+                "小物",
+                "厚手の本"
+              ],
+              "illustration": "smallBox"
+            },
+            {
+              "id": "mercari-takkyubin60",
+              "name": "宅急便 60サイズ",
+              "family": "takkyubin",
+              "priceYen": 750,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 60,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "mercari-takkyubin80",
+              "name": "宅急便 80サイズ",
+              "family": "takkyubin",
+              "priceYen": 850,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 80,
+                "maxWeightKg": 5
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "mercari-takkyubin100",
+              "name": "宅急便 100サイズ",
+              "family": "takkyubin",
+              "priceYen": 1050,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 100,
+                "maxWeightKg": 10
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "mercari-takkyubin120",
+              "name": "宅急便 120サイズ",
+              "family": "takkyubin",
+              "priceYen": 1200,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 120,
+                "maxWeightKg": 15
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "mercari-takkyubin140",
+              "name": "宅急便 140サイズ",
+              "family": "takkyubin",
+              "priceYen": 1450,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 140,
+                "maxWeightKg": 20
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "mercari-takkyubin160",
+              "name": "宅急便 160サイズ",
+              "family": "takkyubin",
+              "priceYen": 1700,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 160,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "mercari-takkyubin180",
+              "name": "宅急便 180サイズ",
+              "family": "takkyubin",
+              "priceYen": 2100,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 180,
+                "maxWeightKg": 30
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "mercari-takkyubin200",
+              "name": "宅急便 200サイズ",
+              "family": "takkyubin",
+              "priceYen": 2500,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 200,
+                "maxWeightKg": 30
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            }
+          ]
+        },
+        {
+          "name": "ゆうゆうメルカリ便",
+          "carrier": "japanPost",
+          "methods": [
+            {
+              "id": "mercari-yuPacketPostMini",
+              "name": "ゆうパケットポストmini",
+              "family": null,
+              "priceYen": 160,
+              "material": {
+                "name": "ゆうパケットポストmini専用封筒",
+                "priceYen": 20,
+                "affiliateKey": "yuPacketPostMiniEnvelope"
+              },
+              "limits": {
+                "maxLongCm": 21.1,
+                "maxMidCm": 16.8,
+                "maxShortCm": 3.0,
+                "maxSumCm": null,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "トレカ",
+                "アクセサリー",
+                "缶バッジ"
+              ],
+              "illustration": "envelope"
+            },
+            {
+              "id": "mercari-yuPacketPostBox",
+              "name": "ゆうパケットポスト（専用箱）",
+              "family": "yuPacketPost",
+              "priceYen": 215,
+              "material": {
+                "name": "ゆうパケットポスト専用箱",
+                "priceYen": 65,
+                "affiliateKey": "yuPacketPostBox"
+              },
+              "limits": {
+                "maxLongCm": 32.7,
+                "maxMidCm": 22.8,
+                "maxShortCm": 3.0,
+                "maxSumCm": null,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "Tシャツ",
+                "本",
+                "ゲームソフト"
+              ],
+              "illustration": "thinBox"
+            },
+            {
+              "id": "mercari-yuPacketPostSeal",
+              "name": "ゆうパケットポスト（発送用シール）",
+              "family": "yuPacketPost",
+              "priceYen": 215,
+              "material": {
+                "name": "ゆうパケットポスト発送用シール",
+                "priceYen": 5,
+                "affiliateKey": "yuPacketPostSeal"
+              },
+              "limits": {
+                "maxLongCm": 34,
+                "maxMidCm": null,
+                "maxShortCm": 3.0,
+                "maxSumCm": 60,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "Tシャツ",
+                "本",
+                "ゲームソフト"
+              ],
+              "illustration": "freeEnvelope"
+            },
+            {
+              "id": "mercari-yuPacket",
+              "name": "ゆうパケット",
+              "family": null,
+              "priceYen": 230,
+              "material": null,
+              "limits": {
+                "maxLongCm": 34,
+                "maxMidCm": null,
+                "maxShortCm": 3.0,
+                "maxSumCm": 60,
+                "maxWeightKg": 1
+              },
+              "goodFor": [
+                "Tシャツ",
+                "本",
+                "ゲームソフト"
+              ],
+              "illustration": "freeEnvelope"
+            },
+            {
+              "id": "mercari-yuPacketPlus",
+              "name": "ゆうパケットプラス",
+              "family": null,
+              "priceYen": 455,
+              "material": {
+                "name": "ゆうパケットプラス専用箱",
+                "priceYen": 65,
+                "affiliateKey": "yuPacketPlusBox"
+              },
+              "limits": {
+                "maxLongCm": 24,
+                "maxMidCm": 17,
+                "maxShortCm": 7,
+                "maxSumCm": null,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "コスメ",
+                "小物",
+                "厚手の本"
+              ],
+              "illustration": "smallBox"
+            },
+            {
+              "id": "mercari-yuPack60",
+              "name": "ゆうパック 60サイズ",
+              "family": "yuPack",
+              "priceYen": 770,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 60,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "mercari-yuPack80",
+              "name": "ゆうパック 80サイズ",
+              "family": "yuPack",
+              "priceYen": 870,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 80,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "mercari-yuPack100",
+              "name": "ゆうパック 100サイズ",
+              "family": "yuPack",
+              "priceYen": 1070,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 100,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "mercari-yuPack120",
+              "name": "ゆうパック 120サイズ",
+              "family": "yuPack",
+              "priceYen": 1200,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 120,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "mercari-yuPack140",
+              "name": "ゆうパック 140サイズ",
+              "family": "yuPack",
+              "priceYen": 1450,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 140,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "mercari-yuPack160",
+              "name": "ゆうパック 160サイズ",
+              "family": "yuPack",
+              "priceYen": 1700,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 160,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "mercari-yuPack170",
+              "name": "ゆうパック 170サイズ",
+              "family": "yuPack",
+              "priceYen": 1900,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 170,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rakuma",
+      "displayName": "楽天ラクマ",
+      "services": [
+        {
+          "name": "かんたんラクマパック（ヤマト運輸）",
+          "carrier": "yamato",
+          "methods": [
+            {
+              "id": "rakuma-nekoposu",
+              "name": "ネコポス",
+              "family": null,
+              "priceYen": 200,
+              "material": null,
+              "limits": {
+                "maxLongCm": 34,
+                "maxMidCm": null,
+                "maxShortCm": 3.0,
+                "maxSumCm": 60,
+                "maxWeightKg": 1
+              },
+              "goodFor": [
+                "Tシャツ",
+                "本",
+                "ゲームソフト"
+              ],
+              "illustration": "freeEnvelope"
+            },
+            {
+              "id": "rakuma-compact",
+              "name": "宅急便コンパクト（専用BOX）",
+              "family": null,
+              "priceYen": 430,
+              "material": {
+                "name": "宅急便コンパクト専用BOX",
+                "priceYen": 70,
+                "affiliateKey": "compactBox"
+              },
+              "limits": {
+                "maxLongCm": 25,
+                "maxMidCm": 20,
+                "maxShortCm": 5,
+                "maxSumCm": null,
+                "maxWeightKg": null
+              },
+              "goodFor": [
+                "コスメ",
+                "小物",
+                "厚手の本"
+              ],
+              "illustration": "smallBox"
+            },
+            {
+              "id": "rakuma-takkyubin60",
+              "name": "宅急便 60サイズ",
+              "family": "takkyubin",
+              "priceYen": 650,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 60,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "rakuma-takkyubin80",
+              "name": "宅急便 80サイズ",
+              "family": "takkyubin",
+              "priceYen": 750,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 80,
+                "maxWeightKg": 5
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "rakuma-takkyubin100",
+              "name": "宅急便 100サイズ",
+              "family": "takkyubin",
+              "priceYen": 1050,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 100,
+                "maxWeightKg": 10
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "rakuma-takkyubin120",
+              "name": "宅急便 120サイズ",
+              "family": "takkyubin",
+              "priceYen": 1200,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 120,
+                "maxWeightKg": 15
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "rakuma-takkyubin140",
+              "name": "宅急便 140サイズ",
+              "family": "takkyubin",
+              "priceYen": 1400,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 140,
+                "maxWeightKg": 20
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "rakuma-takkyubin160",
+              "name": "宅急便 160サイズ",
+              "family": "takkyubin",
+              "priceYen": 1500,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 160,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "rakuma-takkyubin180",
+              "name": "宅急便 180サイズ",
+              "family": "takkyubin",
+              "priceYen": 2800,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 180,
+                "maxWeightKg": 30
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "rakuma-takkyubin200",
+              "name": "宅急便 200サイズ",
+              "family": "takkyubin",
+              "priceYen": 3350,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 200,
+                "maxWeightKg": 30
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            }
+          ]
+        },
+        {
+          "name": "かんたんラクマパック（日本郵便）",
+          "carrier": "japanPost",
+          "methods": [
+            {
+              "id": "rakuma-yuPacketPostMini",
+              "name": "ゆうパケットポストmini",
+              "family": null,
+              "priceYen": 150,
+              "material": {
+                "name": "ゆうパケットポストmini専用封筒",
+                "priceYen": 20,
+                "affiliateKey": "yuPacketPostMiniEnvelope"
+              },
+              "limits": {
+                "maxLongCm": 21.1,
+                "maxMidCm": 16.8,
+                "maxShortCm": 3.0,
+                "maxSumCm": null,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "トレカ",
+                "アクセサリー",
+                "缶バッジ"
+              ],
+              "illustration": "envelope"
+            },
+            {
+              "id": "rakuma-yuPacketPostBox",
+              "name": "ゆうパケットポスト（専用箱）",
+              "family": "yuPacketPost",
+              "priceYen": 175,
+              "material": {
+                "name": "ゆうパケットポスト専用箱",
+                "priceYen": 65,
+                "affiliateKey": "yuPacketPostBox"
+              },
+              "limits": {
+                "maxLongCm": 32.7,
+                "maxMidCm": 22.8,
+                "maxShortCm": 3.0,
+                "maxSumCm": null,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "Tシャツ",
+                "本",
+                "ゲームソフト"
+              ],
+              "illustration": "thinBox"
+            },
+            {
+              "id": "rakuma-yuPacketPostSeal",
+              "name": "ゆうパケットポスト（発送用シール）",
+              "family": "yuPacketPost",
+              "priceYen": 175,
+              "material": {
+                "name": "ゆうパケットポスト発送用シール",
+                "priceYen": 5,
+                "affiliateKey": "yuPacketPostSeal"
+              },
+              "limits": {
+                "maxLongCm": 34,
+                "maxMidCm": null,
+                "maxShortCm": 3.0,
+                "maxSumCm": 60,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "Tシャツ",
+                "本",
+                "ゲームソフト"
+              ],
+              "illustration": "freeEnvelope"
+            },
+            {
+              "id": "rakuma-yuPacket",
+              "name": "ゆうパケット",
+              "family": null,
+              "priceYen": 200,
+              "material": null,
+              "limits": {
+                "maxLongCm": 34,
+                "maxMidCm": null,
+                "maxShortCm": 3.0,
+                "maxSumCm": 60,
+                "maxWeightKg": 1
+              },
+              "goodFor": [
+                "Tシャツ",
+                "本",
+                "ゲームソフト"
+              ],
+              "illustration": "freeEnvelope"
+            },
+            {
+              "id": "rakuma-yuPacketPlus",
+              "name": "ゆうパケットプラス",
+              "family": null,
+              "priceYen": 380,
+              "material": {
+                "name": "ゆうパケットプラス専用箱",
+                "priceYen": 65,
+                "affiliateKey": "yuPacketPlusBox"
+              },
+              "limits": {
+                "maxLongCm": 24,
+                "maxMidCm": 17,
+                "maxShortCm": 7,
+                "maxSumCm": null,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "コスメ",
+                "小物",
+                "厚手の本"
+              ],
+              "illustration": "smallBox"
+            },
+            {
+              "id": "rakuma-yuPack60",
+              "name": "ゆうパック 60サイズ",
+              "family": "yuPack",
+              "priceYen": 700,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 60,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "rakuma-yuPack80",
+              "name": "ゆうパック 80サイズ",
+              "family": "yuPack",
+              "priceYen": 800,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 80,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "rakuma-yuPack100",
+              "name": "ゆうパック 100サイズ",
+              "family": "yuPack",
+              "priceYen": 1150,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 100,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "rakuma-yuPack120",
+              "name": "ゆうパック 120サイズ",
+              "family": "yuPack",
+              "priceYen": 1350,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 120,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "rakuma-yuPack140",
+              "name": "ゆうパック 140サイズ",
+              "family": "yuPack",
+              "priceYen": 1500,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 140,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "rakuma-yuPack160",
+              "name": "ゆうパック 160サイズ",
+              "family": "yuPack",
+              "priceYen": 1500,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 160,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "rakuma-yuPack170",
+              "name": "ゆうパック 170サイズ",
+              "family": "yuPack",
+              "priceYen": 1500,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 170,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yahooFleamarket",
+      "displayName": "Yahoo!フリマ",
+      "services": [
+        {
+          "name": "おてがる配送（ヤマト運輸）",
+          "carrier": "yamato",
+          "methods": [
+            {
+              "id": "yahooFleamarket-nekoposu",
+              "name": "ネコポス",
+              "family": null,
+              "priceYen": 210,
+              "material": null,
+              "limits": {
+                "maxLongCm": 34,
+                "maxMidCm": null,
+                "maxShortCm": 3.0,
+                "maxSumCm": 60,
+                "maxWeightKg": 1
+              },
+              "goodFor": [
+                "Tシャツ",
+                "本",
+                "ゲームソフト"
+              ],
+              "illustration": "freeEnvelope"
+            },
+            {
+              "id": "yahooFleamarket-compact",
+              "name": "宅急便コンパクト（専用BOX）",
+              "family": null,
+              "priceYen": 490,
+              "material": {
+                "name": "宅急便コンパクト専用BOX",
+                "priceYen": 70,
+                "affiliateKey": "compactBox"
+              },
+              "limits": {
+                "maxLongCm": 25,
+                "maxMidCm": 20,
+                "maxShortCm": 5,
+                "maxSumCm": null,
+                "maxWeightKg": null
+              },
+              "goodFor": [
+                "コスメ",
+                "小物",
+                "厚手の本"
+              ],
+              "illustration": "smallBox"
+            },
+            {
+              "id": "yahooFleamarket-takkyubin60",
+              "name": "宅急便 60サイズ",
+              "family": "takkyubin",
+              "priceYen": 750,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 60,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "yahooFleamarket-takkyubin80",
+              "name": "宅急便 80サイズ",
+              "family": "takkyubin",
+              "priceYen": 850,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 80,
+                "maxWeightKg": 5
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "yahooFleamarket-takkyubin100",
+              "name": "宅急便 100サイズ",
+              "family": "takkyubin",
+              "priceYen": 1050,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 100,
+                "maxWeightKg": 10
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "yahooFleamarket-takkyubin120",
+              "name": "宅急便 120サイズ",
+              "family": "takkyubin",
+              "priceYen": 1200,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 120,
+                "maxWeightKg": 15
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "yahooFleamarket-takkyubin140",
+              "name": "宅急便 140サイズ",
+              "family": "takkyubin",
+              "priceYen": 1400,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 140,
+                "maxWeightKg": 20
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "yahooFleamarket-takkyubin160",
+              "name": "宅急便 160サイズ",
+              "family": "takkyubin",
+              "priceYen": 1700,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 160,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "yahooFleamarket-takkyubin180",
+              "name": "宅急便 180サイズ",
+              "family": "takkyubin",
+              "priceYen": 2100,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 180,
+                "maxWeightKg": 30
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "yahooFleamarket-takkyubin200",
+              "name": "宅急便 200サイズ",
+              "family": "takkyubin",
+              "priceYen": 2500,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 200,
+                "maxWeightKg": 30
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            }
+          ]
+        },
+        {
+          "name": "おてがる配送（日本郵便）",
+          "carrier": "japanPost",
+          "methods": [
+            {
+              "id": "yahooFleamarket-yuPacketPostMini",
+              "name": "ゆうパケットポストmini",
+              "family": null,
+              "priceYen": 160,
+              "material": {
+                "name": "ゆうパケットポストmini専用封筒",
+                "priceYen": 20,
+                "affiliateKey": "yuPacketPostMiniEnvelope"
+              },
+              "limits": {
+                "maxLongCm": 21.1,
+                "maxMidCm": 16.8,
+                "maxShortCm": 3.0,
+                "maxSumCm": null,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "トレカ",
+                "アクセサリー",
+                "缶バッジ"
+              ],
+              "illustration": "envelope"
+            },
+            {
+              "id": "yahooFleamarket-yuPacketPostBox",
+              "name": "ゆうパケットポスト（専用箱）",
+              "family": "yuPacketPost",
+              "priceYen": 210,
+              "material": {
+                "name": "ゆうパケットポスト専用箱",
+                "priceYen": 65,
+                "affiliateKey": "yuPacketPostBox"
+              },
+              "limits": {
+                "maxLongCm": 32.7,
+                "maxMidCm": 22.8,
+                "maxShortCm": 3.0,
+                "maxSumCm": null,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "Tシャツ",
+                "本",
+                "ゲームソフト"
+              ],
+              "illustration": "thinBox"
+            },
+            {
+              "id": "yahooFleamarket-yuPacketPostSeal",
+              "name": "ゆうパケットポスト（発送用シール）",
+              "family": "yuPacketPost",
+              "priceYen": 210,
+              "material": {
+                "name": "ゆうパケットポスト発送用シール",
+                "priceYen": 5,
+                "affiliateKey": "yuPacketPostSeal"
+              },
+              "limits": {
+                "maxLongCm": 34,
+                "maxMidCm": null,
+                "maxShortCm": 3.0,
+                "maxSumCm": 60,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "Tシャツ",
+                "本",
+                "ゲームソフト"
+              ],
+              "illustration": "freeEnvelope"
+            },
+            {
+              "id": "yahooFleamarket-yuPacket",
+              "name": "ゆうパケット",
+              "family": null,
+              "priceYen": 215,
+              "material": null,
+              "limits": {
+                "maxLongCm": 34,
+                "maxMidCm": null,
+                "maxShortCm": 3.0,
+                "maxSumCm": 60,
+                "maxWeightKg": 1
+              },
+              "goodFor": [
+                "Tシャツ",
+                "本",
+                "ゲームソフト"
+              ],
+              "illustration": "freeEnvelope"
+            },
+            {
+              "id": "yahooFleamarket-yuPacketPlus",
+              "name": "ゆうパケットプラス",
+              "family": null,
+              "priceYen": 410,
+              "material": {
+                "name": "ゆうパケットプラス専用箱",
+                "priceYen": 65,
+                "affiliateKey": "yuPacketPlusBox"
+              },
+              "limits": {
+                "maxLongCm": 24,
+                "maxMidCm": 17,
+                "maxShortCm": 7,
+                "maxSumCm": null,
+                "maxWeightKg": 2
+              },
+              "goodFor": [
+                "コスメ",
+                "小物",
+                "厚手の本"
+              ],
+              "illustration": "smallBox"
+            },
+            {
+              "id": "yahooFleamarket-yuPack60",
+              "name": "ゆうパック 60サイズ",
+              "family": "yuPack",
+              "priceYen": 750,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 60,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "yahooFleamarket-yuPack80",
+              "name": "ゆうパック 80サイズ",
+              "family": "yuPack",
+              "priceYen": 850,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 80,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "yahooFleamarket-yuPack100",
+              "name": "ゆうパック 100サイズ",
+              "family": "yuPack",
+              "priceYen": 1050,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 100,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "yahooFleamarket-yuPack120",
+              "name": "ゆうパック 120サイズ",
+              "family": "yuPack",
+              "priceYen": 1200,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 120,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "yahooFleamarket-yuPack140",
+              "name": "ゆうパック 140サイズ",
+              "family": "yuPack",
+              "priceYen": 1400,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 140,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "yahooFleamarket-yuPack160",
+              "name": "ゆうパック 160サイズ",
+              "family": "yuPack",
+              "priceYen": 1700,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 160,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            },
+            {
+              "id": "yahooFleamarket-yuPack170",
+              "name": "ゆうパック 170サイズ",
+              "family": "yuPack",
+              "priceYen": 1900,
+              "material": null,
+              "limits": {
+                "maxLongCm": null,
+                "maxMidCm": null,
+                "maxShortCm": null,
+                "maxSumCm": 170,
+                "maxWeightKg": 25
+              },
+              "goodFor": [
+                "靴",
+                "バッグ",
+                "小型家電"
+              ],
+              "illustration": "sizedBox"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "version": 2,
+  "items": {
+    "yuPacketPostMiniEnvelope": {
+      "label": "ゆうパケットポストmini専用封筒",
+      "amazonURL": "https://example.invalid/amazon/yuPacketPostMiniEnvelope",
+      "rakutenURL": "https://example.invalid/rakuten/yuPacketPostMiniEnvelope"
+    },
+    "yuPacketPostBox": {
+      "label": "ゆうパケットポスト専用箱",
+      "amazonURL": "https://example.invalid/amazon/yuPacketPostBox",
+      "rakutenURL": "https://example.invalid/rakuten/yuPacketPostBox"
+    },
+    "yuPacketPostSeal": {
+      "label": "ゆうパケットポスト発送用シール",
+      "amazonURL": "https://example.invalid/amazon/yuPacketPostSeal",
+      "rakutenURL": "https://example.invalid/rakuten/yuPacketPostSeal"
+    },
+    "yuPacketPlusBox": {
+      "label": "ゆうパケットプラス専用箱",
+      "amazonURL": "https://example.invalid/amazon/yuPacketPlusBox",
+      "rakutenURL": "https://example.invalid/rakuten/yuPacketPlusBox"
+    },
+    "compactBox": {
+      "label": "宅急便コンパクト専用BOX",
+      "amazonURL": "https://example.invalid/amazon/compactBox",
+      "rakutenURL": "https://example.invalid/rakuten/compactBox"
+    },
+    "thicknessRuler": {
+      "label": "厚さ3cm測定定規",
+      "amazonURL": "https://example.invalid/amazon/thicknessRuler",
+      "rakutenURL": "https://example.invalid/rakuten/thicknessRuler"
+    },
+    "a4Envelope": {
+      "label": "A4封筒",
+      "amazonURL": "https://example.invalid/amazon/a4Envelope",
+      "rakutenURL": "https://example.invalid/rakuten/a4Envelope"
+    },
+    "courierBag": {
+      "label": "宅配ビニール袋",
+      "amazonURL": "https://example.invalid/amazon/courierBag",
+      "rakutenURL": "https://example.invalid/rakuten/courierBag"
+    },
+    "scale": {
+      "label": "キッチンスケール（2kg・1g単位）",
+      "amazonURL": "https://example.invalid/amazon/scale",
+      "rakutenURL": "https://example.invalid/rakuten/scale"
+    }
+  },
+  "extras": {
+    "mercari-nekoposu": [
+      "courierBag",
+      "thicknessRuler",
+      "scale"
+    ],
+    "mercari-yuPacket": [
+      "thicknessRuler",
+      "a4Envelope",
+      "scale"
+    ],
+    "rakuma-nekoposu": [
+      "courierBag",
+      "thicknessRuler",
+      "scale"
+    ],
+    "rakuma-yuPacket": [
+      "thicknessRuler",
+      "a4Envelope",
+      "scale"
+    ],
+    "yahooFleamarket-nekoposu": [
+      "courierBag",
+      "thicknessRuler",
+      "scale"
+    ],
+    "yahooFleamarket-yuPacket": [
+      "thicknessRuler",
+      "a4Envelope",
+      "scale"
+    ]
+  }
+}
